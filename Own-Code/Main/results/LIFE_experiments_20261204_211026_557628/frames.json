@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "position_unit": "m",
+  "velocity_unit": "m/s",
+  "time_unit": "s",
+  "mass_unit": "kg",
+  "area_unit": "m^2",
+  "absolute_frame": "Earth-centred ICRF",
+  "relative_frame": "Base-centred, ICRF axis directions; subtract Base position and velocity",
+  "halo_frame": "Sun-owned Syst_SEM_L2: SEM_L2 origin and rotating axes",
+  "epoch": "epoch_EpSec: seconds since scenario epoch BASE_SEED_UTCG",
+  "elapsed": "elapsed_s: seconds since follower release T0",
+  "impulse_frame": "Earth ICRF axes; m/s",
+  "los_error": "Dot of position error with instantaneous reference LOS",
+  "lateral_error": "Norm of position error projected perpendicular to reference LOS",
+  "burn_sides": "pre_departure, post_departure, coast, pre_arrival, post_arrival",
+  "baselines": {
+    "nulling": [
+      "SC1-SC2",
+      "SC3-SC4"
+    ],
+    "imaging": [
+      "SC1-SC3",
+      "SC2-SC4"
+    ]
+  }
+}

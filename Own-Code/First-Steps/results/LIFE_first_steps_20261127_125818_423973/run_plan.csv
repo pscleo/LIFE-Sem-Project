@@ -1,0 +1,11 @@
+operation,duration_days,spacing_hours,spacecraft,targeted_legs
+Rotating baseline,7.0,5.0,5,170
+Rotating baseline,7.0,10.0,5,85
+Rotating baseline,7.0,15.0,5,60
+Fixed baseline,7.0,5.0,5,170
+Fixed baseline,7.0,10.0,5,85
+Fixed baseline,7.0,15.0,5,60
+repointing,2.0,5.0,5,50
+repointing,2.0,10.0,5,25
+repointing,2.0,15.0,5,20
+single_transfer,0.625,15.0,1,1

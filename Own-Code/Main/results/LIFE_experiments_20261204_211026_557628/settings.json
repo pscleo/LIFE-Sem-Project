@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-04T21:11:03.189205+00:00",
+  "status": "running",
+  "QUICK_CHECK": true,
+  "QUICK_LABELS": [
+    "SC1",
+    "combiner"
+  ],
+  "QUICK_BURN_SPACINGS_HOURS": [
+    3.0
+  ],
+  "QUICK_OBSERVATION_HOURS": 2.0,
+  "NUM_SPACECRAFT": 5,
+  "SPACECRAFT_LABELS": null,
+  "BURN_SPACINGS_HOURS": [
+    1.0
+  ],
+  "OBSERVATION_PHASES": [
+    "search"
+  ],
+  "SEARCH_DURATION_HOURS": 24.0,
+  "CHARACTERISATION_WEEKS": 3.0,
+  "ROTATION_PERIOD_HOURS": 24.0,
+  "INITIAL_ROTATION_PHASE_DEG": 0.0,
+  "RUN_ROTATION": true,
+  "RUN_FIXED_BASELINE": false,
+  "RUN_SLEW": true,
+  "RUN_RESIZING": true,
+  "RUN_RESIZING_ROTATION": false,
+  "NULLING_BASELINE_M": 52.5,
+  "RESIZE_NULLING_BASELINES_M": [
+    25.0,
+    80.0
+  ],
+  "RESIZE_LEG_HOURS": [
+    6.0
+  ],
+  "LOS_START": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "SLEW_ANGLE_DEG": 5.0,
+  "SLEW_DURATION_HOURS": 6.0,
+  "SLEW_AXIS_LOCAL": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "SLEW_PIVOT": "combiner",
+  "START_OFFSET_DAYS": 0.0,
+  "START_WITH_REFERENCE_VELOCITY": false,
+  "STOP_AT_END": true,
+  "SAMPLE_S": 300.0,
+  "POSITION_TOL_M": 0.001,
+  "VELOCITY_TOL_MPS": 1e-06,
+  "LOS_ASSESSMENT_M": 0.01,
+  "LATERAL_ASSESSMENT_M": 0.1,
+  "DC_PERTURBATION_MPS": 0.0001,
+  "DC_MAX_STEP_MPS": 0.1,
+  "DC_MAX_ITERATIONS": 30,
+  "TOTAL_MASS_KG": 3500.0,
+  "FUEL_MASS_KG": 700.0,
+  "DRY_MASS_KG": 2800.0,
+  "AREA_M2": 25.0,
+  "CR": 1.0,
+  "CD": 2.2,
+  "SAVE_STK_EPHEMERIDES": true,
+  "SAVE_SCENARIO": false,
+  "SHOW_CASE_PLOTS": true,
+  "RESULTS_ROOT": "/Users/pedroleonardo/Desktop/LIFE/Working/Own-Code/Main/results",
+  "PROPAGATOR_NAME": "Earth Default High Fidelity v13",
+  "BASE_SEED_UTCG": "6 Oct 2022 07:10:00.000",
+  "BASE_SEED_R_M": [
+    1158031680.0,
+    93983179.2,
+    432308211.0
+  ],
+  "BASE_SEED_V_MPS": [
+    -124.13911218,
+    510.44906145,
+    237.63841329
+  ],
+  "LABELS": [
+    "SC1",
+    "SC2",
+    "SC3",
+    "SC4",
+    "combiner"
+  ],
+  "DAY_S": 86400.0,
+  "SELECTED_LABELS": [
+    "SC1",
+    "combiner"
+  ],
+  "SELECTED_VERTICES": [
+    0,
+    4
+  ],
+  "SPACINGS_HOURS": [
+    3.0
+  ],
+  "ROTATION_PERIOD_S": 86400.0,
+  "IMAGING_BASELINE_M": 315.0,
+  "COMBINER_HEIGHT_M": 630.0,
+  "RESIZE_KNOTS_S": [
+    0.0,
+    21600.0
+  ],
+  "RESIZE_DURATION_S": 21600.0,
+  "SLEW_DURATION_S": 21600.0,
+  "PHASES": [
+    "search"
+  ],
+  "OPERATIONS": [
+    [
+      "rotation",
+      "search",
+      7200.0
+    ],
+    [
+      "slew",
+      "between_observations",
+      21600.0
+    ],
+    [
+      "resize",
+      "between_observations",
+      21600.0
+    ]
+  ],
+  "RUN_TAG": "20261204_211026_557628",
+  "OUT": "/Users/pedroleonardo/Desktop/LIFE/Working/Own-Code/Main/results/LIFE_experiments_20261204_211026_557628",
+  "SHAPE": [
+    [
+      -3.0,
+      -0.5,
+      0.0
+    ],
+    [
+      -3.0,
+      0.5,
+      0.0
+    ],
+    [
+      3.0,
+      -0.5,
+      0.0
+    ],
+    [
+      3.0,
+      0.5,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      12.0
+    ]
+  ],
+  "Q0": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "VERTICES": [
+    [
+      -157.5,
+      -26.25,
+      0.0
+    ],
+    [
+      -157.5,
+      26.25,
+      0.0
+    ],
+    [
+      157.5,
+      -26.25,
+      0.0
+    ],
+    [
+      157.5,
+      26.25,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      630.0
+    ]
+  ],
+  "PAIRS": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "EDGES": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "SLEW_AXIS": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "SLEW_ANGLE": 0.08726646259971647,
+  "PIVOT_M": [
+    0.0,
+    0.0,
+    630.0
+  ],
+  "LOS_END": [
+    0.08715574274765818,
+    0.0,
+    0.9961946980917457
+  ],
+  "DISPLAY_RADIUS_M": 1920.0,
+  "mass_interpretation": "Initial wet mass 3500 kg; dry mass 2800 kg; propellant mass 700 kg; no mass depletion",
+  "geometry_status": "Meeting geometry: rectangular X-array, 6:1 ratio, all dimensions scale together",
+  "observation_status": "24 h rotation, 24 h search, 2\u20134 week characterisation are working assumptions",
+  "manoeuvre_status": "Slew pivot/angle/duration and resize duration are study assumptions",
+  "attitude_cost_included": false,
+  "base_model": "Free coast from rounded embedded state; no halo maintenance",
+  "base_seed_provenance": "Supplied first-steps notebook embedded Earth-ICRF state, 6 Oct 2022 07:10 UTC"
+}

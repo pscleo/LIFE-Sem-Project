@@ -1,0 +1,4 @@
+operation,phase,duration_s,burn_spacing_hours,spacecraft,targeted_legs
+rotation,search,7200.0,3.0,2,2
+slew,between_observations,21600.0,3.0,2,4
+resize,between_observations,21600.0,3.0,2,4
