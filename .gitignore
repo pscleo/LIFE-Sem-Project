@@ -1,6 +1,7 @@
 # Generated experiment results, animations and STK scenarios
 /Own-Code/First-Steps/results/
 /Own-Code/Main/results/
+/Own-Code/Main/results_final/
 
 # Python and Jupyter caches
 __pycache__/
